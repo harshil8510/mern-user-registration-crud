@@ -1,0 +1,74 @@
+.table-container {
+    width: 95%;
+    margin: 30px auto;
+    background: #fff8f0;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    overflow-x: auto;
+  }
+  
+  .table-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #5c3d2e;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  th {
+    background: #8b5e3c;
+    color: white;
+    padding: 14px;
+    font-size: 14px;
+  }
+  
+  td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    color: #5c3d2e;
+  }
+  
+  tr:hover {
+    background: #f8e7d3;
+  }
+  
+  .table-image {
+    width: 55px;
+    height: 55px;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+  
+  .edit-btn {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    margin-right: 6px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .edit-btn:hover {
+    background: #e69500;
+  }
+  
+  .delete-btn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .delete-btn:hover {
+    background: darkred;
+  }
